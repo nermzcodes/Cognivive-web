@@ -191,3 +191,4 @@ async def toggle_completion(
     if not result:
         raise HTTPException(status_code=404, detail="Habit not found")
     return result
+

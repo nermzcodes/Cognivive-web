@@ -40,3 +40,4 @@ def test_scores_sum_to_one():
     result = predict("I am surprised")
     total = round(sum(result["scores"].values()), 1)
     assert total == 1.0
+

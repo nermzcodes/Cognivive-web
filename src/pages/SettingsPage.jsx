@@ -235,7 +235,7 @@ export default function SettingsPage() {
 
       <Card title="Data" icon={Database}>
         <div className="text-sm text-muted leading-relaxed">
-          Journal and habit data lives in Supabase and is tied to your account. Games and focus sessions are stored locally.
+          Journal and habit data lives in Supabase and is tied to your account.
         </div>
         <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
           <button

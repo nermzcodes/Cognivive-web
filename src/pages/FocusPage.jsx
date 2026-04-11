@@ -86,7 +86,7 @@ function getTipsFor(reason) {
   if (r.includes("interview")) {
     return [
       "Aim for clarity over speed: explain your approach out loud.",
-      "Finish with a quick review: what would you refactor?",
+      "Finish with a quick review: what would you change?",
     ];
   }
   if (r.includes("read")) {
@@ -103,7 +103,7 @@ function getTipsFor(reason) {
   }
   return [
     "Set one clear goal before you start.",
-    "Stop when the timer ends — rest is part of the work.",
+    "Stop when the timer ends",
   ];
 }
 

@@ -83,7 +83,7 @@ async def coach_reflect(request: CoachRequest):
     system_prompt = (
         "You are a warm, encouraging wellness coach for Cognivive, "
         "an app that promotes productive screen time and mindful habits "
-        "over doomscrolling. You are concise, specific, and always "
+        "over doomscrolling. You are concise, specific and always "
         "reference the user's actual habit data. Never use generic advice. "
         "Keep your response under 120 words."
     )
@@ -148,7 +148,7 @@ def _build_coach_prompt(habits: list, mode: str, user_name: str) -> str:
         return (
             f"Write a weekly reflection for {user_name or 'the user'} based on their habits:\n"
             f"{habits_text}\n\n"
-            "Acknowledge what went well, identify one area to improve, "
+            "Acknowledge what went well, identify one area to improve "
             "and end with a single actionable focus for next week."
         )
     else:

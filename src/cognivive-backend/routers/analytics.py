@@ -191,3 +191,4 @@ async def export_data(current_user=Depends(get_current_user), db=Depends(get_db)
         media_type="text/csv",
         headers={"Content-Disposition": "attachment; filename=cognivive-export.csv"}
     )
+

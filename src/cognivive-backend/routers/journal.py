@@ -106,7 +106,7 @@ async def journal_coach(
         for r in rows
     ])
 
-    prompt = f"Here are my recent journal entries:\n{summary}\n\nPlease give me a warm, personalised reflection on how I've been feeling. Notice any patterns, acknowledge what I'm going through, and offer one gentle, actionable suggestion. Keep it under 120 words and speak directly to me."
+    prompt = f"Here are my recent journal entries:\n{summary}\n\nPlease give me a warm, personalised reflection on how I've been feeling. Notice any patterns, acknowledge what I'm going through and offer one gentle, actionable suggestion. Keep it under 120 words and speak directly to me."
 
     async def stream():
         try:
