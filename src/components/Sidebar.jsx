@@ -60,7 +60,7 @@ function NavItem({ label, icon: Icon, active, collapsed, onClick, isDark }) {
   );
 }
 
-export default function Sidebar() {
+export default function Sidebar({ onNavigate }) {
   const navigate = useNavigate();
   const { pathname } = useLocation();
   const { logout, user } = useAuth();
@@ -187,6 +187,7 @@ export default function Sidebar() {
   function handleLogout() {
     logout();
     navigate("/login");
+    onNavigate?.();
   }
 
   return (
@@ -222,7 +223,7 @@ export default function Sidebar() {
         <div className="mt-6 flex justify-center">
           <button
             className="group h-12 w-12 rounded-2xl bg-transparent grid place-items-center"
-            onClick={() => navigate("/account")}
+            onClick={() => { navigate("/account"); onNavigate?.(); }}
             aria-label="Account"
           >
             {privacyMode ? (
@@ -245,7 +246,7 @@ export default function Sidebar() {
         </div>
       ) : (
         <button
-          onClick={() => navigate("/account")}
+          onClick={() => { navigate("/account"); onNavigate?.(); }}
           className={["mt-6 w-full rounded-3xl p-4 overflow-hidden text-left transition",
             isDark ? "bg-white/10 hover:bg-white/20" : "bg-black/5 hover:bg-black/10"].join(" ")}
         >
@@ -283,7 +284,7 @@ export default function Sidebar() {
             icon={it.icon}
             active={pathname === it.path}
             collapsed={collapsed}
-            onClick={() => navigate(it.path)}
+            onClick={() => { navigate(it.path); onNavigate?.(); }}
             isDark={isDark}
           />
         ))}
