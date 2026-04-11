@@ -1,0 +1,10 @@
+node_modules/
+dist/
+src/cognivive-backend/venv/
+src/cognivive-backend/__pycache__/
+src/cognivive-backend/routers/__pycache__/
+*.pyc
+.env
+src/cognivive-backend/.env
+.env
+*.pkl
