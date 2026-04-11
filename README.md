@@ -120,3 +120,29 @@ The backend includes pytest unit tests for the emotion detector:
     cd src/cognivive-backend
     source venv/bin/activate
     pytest test_emotion_detector.py -v
+## User Guide
+
+**Dashboard** — your home screen showing your cognitive score, level, mood average and action centre. Complete the suggested actions daily to earn XP and maintain streaks.
+
+**Journal** — write a daily reflection and set your mood score. As you type the ML model detects your emotion in real time. Press Analyse & Save to store the entry. Expand any past entry to see the full emotion breakdown.
+
+**Habits** — add habits with a name and schedule. Press the tick button to log a completion for today. The weekly grid shows your progress across the current week.
+
+**Focus** — set a focus duration and optional break, pick a reason, then press Start. The session is logged automatically when the timer completes.
+
+**Insights** — view your mood trends, emotion distribution, habit completion and top tags over time. Data updates as you use the app.
+
+**Games** — choose from four cognitive mini-games. Progress, XP and achievements are saved locally to your device.
+
+**Settings** — change font size, colour theme and privacy mode. Export your journal and habit data as a CSV file.
+
+## Troubleshooting
+
+If the backend is slow to respond on first load, wait up to 60 seconds for the Render server to wake up.
+
+If emotion detection is not working, check that the backend is running and reachable at the URL set in VITE_API_URL.
+
+If running locally at university, avoid university Wi-Fi which may block non-standard ports. Use a mobile hotspot instead.
+
+If the ML model files are missing locally, run python train_model.py from inside src/cognivive-backend with the virtual environment active. 
+
