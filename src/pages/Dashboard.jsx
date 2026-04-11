@@ -160,7 +160,7 @@ export default function Dashboard() {
     scoreFromSignals({ moodAvg7d, journal7d, habits7d, focusMinutes7d }),
   [moodAvg7d, journal7d, habits7d, focusMinutes7d]);
 
-  // Fire real notifications once per day, only when the action is actually done
+
   useEffect(() => {
     if (!journalDoneToday) return;
     const key = `cognivive_notif_journal_${today}`;

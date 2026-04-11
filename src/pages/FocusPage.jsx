@@ -241,7 +241,7 @@ export default function FocusPage() {
 
       window.dispatchEvent(new Event("cognivive:changed"));
 
-      // Fire a real notification now that the session actually completed
+
       addNotification({
         text: `Focus session complete — ${focusMinutes}m${reason ? ` (${reason})` : ""} logged!`,
         time: "Just now",
