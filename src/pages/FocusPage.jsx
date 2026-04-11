@@ -394,7 +394,7 @@ export default function FocusPage() {
         </div>
       </div>
 
-      <div className="grid grid-cols-3 gap-4 w-full items-start">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 w-full items-start">
         <div className={[PANEL, "p-5 h-[520px]"].join(" ")}>
           <div className="pointer-events-none absolute inset-0 rounded-3xl bg-[radial-gradient(700px_circle_at_0%_0%,rgba(167,139,250,0.12),transparent_55%)]" />
           <div className="relative z-10 space-y-4 overflow-y-auto h-full pr-1">
